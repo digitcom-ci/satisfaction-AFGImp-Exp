@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fiche de Satisfaction – AFG Import-Export</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="form-container">
+
+    <div class="logo-container">
+        <img src="logo.png" alt="Logo" class="logo">
+    </div>
+    
+  <h1>Fiche de Satisfaction – <span>AFG Import-Export</span></h1>
+  <p class="intro">
+    Service d’accompagnement pour l’achat, l’importation et le sourcing de produits.<br>
+    Merci de prendre quelques minutes pour évaluer nos services 🙏
+  </p>
+
+  <form id="satisfactionForm">
+    <label for="date">Date de la commande ou demande :</label>
+    <input type="date" id="date" name="date">
+
+    <label for="client">Nom du client (facultatif) :</label>
+    <input type="text" id="client" name="client">
+
+    <label for="contact">Contact :</label>
+    <input type="text" id="contact" name="contact" required>
+
+    <label for="produit">Produit(s) ou service concerné(s) :</label>
+    <input type="text" id="produit" name="produit">
+
+    <h2>Évaluation du service</h2>
+    <div class="criteria">
+      <p>Accueil et compréhension du besoin :</p>
+      <select id="accueil" name="accueil" required>
+        <option value="">-- Sélectionnez --</option>
+        <option>Très satisfait</option>
+        <option>Satisfait</option>
+        <option>Peu satisfait</option>
+        <option>Pas du tout satisfait</option>
+      </select>
+
+      <p>Propositions de sourcing adaptées :</p>
+      <select id="sourcing" name="sourcing" required>
+        <option value="">-- Sélectionnez --</option>
+        <option>Très satisfait</option>
+        <option>Satisfait</option>
+        <option>Peu satisfait</option>
+        <option>Pas du tout satisfait</option>
+      </select>
+
+      <p>Clarté du devis / prix :</p>
+      <select id="devis" name="devis" required>
+        <option value="">-- Sélectionnez --</option>
+        <option>Très satisfait</option>
+        <option>Satisfait</option>
+        <option>Peu satisfait</option>
+        <option>Pas du tout satisfait</option>
+      </select>
+
+      <p>Suivi de la commande :</p>
+      <select id="suivi" name="suivi" required>
+        <option value="">-- Sélectionnez --</option>
+        <option>Très satisfait</option>
+        <option>Satisfait</option>
+        <option>Peu satisfait</option>
+        <option>Pas du tout satisfait</option>
+      </select>
+
+      <p>Délai de réception :</p>
+      <select id="delai" name="delai" required>
+        <option value="">-- Sélectionnez --</option>
+        <option>Très satisfait</option>
+        <option>Satisfait</option>
+        <option>Peu satisfait</option>
+        <option>Pas du tout satisfait</option>
+      </select>
+
+      <p>Qualité du produit reçu :</p>
+      <select id="qualite" name="qualite" required>
+        <option value="">-- Sélectionnez --</option>
+        <option>Très satisfait</option>
+        <option>Satisfait</option>
+        <option>Peu satisfait</option>
+        <option>Pas du tout satisfait</option>
+      </select>
+
+      <p>Respect du budget :</p>
+      <select id="budget" name="budget" required>
+        <option value="">-- Sélectionnez --</option>
+        <option>Très satisfait</option>
+        <option>Satisfait</option>
+        <option>Peu satisfait</option>
+        <option>Pas du tout satisfait</option>
+      </select>
+
+      <p>Disponibilité et écoute de l’équipe :</p>
+      <select id="equipe" name="equipe" required>
+        <option value="">-- Sélectionnez --</option>
+        <option>Très satisfait</option>
+        <option>Satisfait</option>
+        <option>Peu satisfait</option>
+        <option>Pas du tout satisfait</option>
+      </select>
+    </div>
+
+    <h2>Commentaires / suggestions :</h2>
+    <textarea id="commentaires" name="commentaires" rows="4"></textarea>
+
+    <h2>Note globale :</h2>
+    <input type="number" id="note" name="note" min="1" max="10" placeholder="/10">
+
+    <h2>Souhaitez-vous recommander AFG Import-Export à un proche ?</h2>
+    <select id="recommander" name="recommander" required>
+      <option value="">-- Sélectionnez --</option>
+      <option>Oui</option>
+      <option>Non</option>
+    </select>
+
+    <button type="submit">Envoyer par WhatsApp</button>
+  </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
